@@ -1,13 +1,15 @@
 ---
-title: "【すぐ消す】連携テスト"
+title: 【すぐ消す】連携テスト
 tags:
-  - "Test"
+  - テスト
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-03T19:07:47+09:00'
+id: 9695569da0b3f6f8e605
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 この記事は、自動連携の動作確認のために投稿したテスト記事です。確認が終わったら削除します。
