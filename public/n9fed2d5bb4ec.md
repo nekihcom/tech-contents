@@ -1,13 +1,13 @@
 ---
-title: 【すぐ消す】連携テスト
+title: "【すぐ消す】連携テスト"
 tags:
-  - テスト
+  - "テスト"
 private: false
-updated_at: '2026-12-03T19:07:47+09:00'
-id: 9695569da0b3f6f8e605
+updated_at: "2026-12-03T19:07:47+09:00"
+id: "9695569da0b3f6f8e605"
 organization_url_name: null
 slide: false
-ignorePublish: false
+ignorePublish: true
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
