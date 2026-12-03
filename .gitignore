@@ -1,0 +1,4 @@
+node_modules
+.env
+# qiita-cli が Qiita 上の記事を取得したときのキャッシュ
+.remote
